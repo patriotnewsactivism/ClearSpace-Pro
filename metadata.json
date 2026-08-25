@@ -1,0 +1,6 @@
+{
+  "name": "Phone Storage Duplicate & Empty Folder Cleaner",
+  "description": "Quickly scan internal and external phone storage for duplicate files and empty folders with intelligent auto-selection and 1-tap secure deletion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
